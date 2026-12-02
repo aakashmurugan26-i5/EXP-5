@@ -2,7 +2,7 @@
 
 | **Name :** | AAKASH M | **Reg. No :** | 26001770|
 |---|---|---|---|
-| **Date :** |29/11/2026 | **Batch / Section :** | 19EE305 |
+| **Date :** |21/10/2026 | **Batch / Section :** | 19EE305 |
 
 ---
 
